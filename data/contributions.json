@@ -1,43 +1,8 @@
 {
   "username": "dusssi",
   "source": "https://github.com/users/dusssi/contributions",
-  "fetched_at": "2026-12-12T22:14:58.993433+00:00",
+  "fetched_at": "2026-12-13T21:42:20.912472+00:00",
   "days": [
-    {
-      "date": "2025-12-07",
-      "level": 1,
-      "count": null
-    },
-    {
-      "date": "2025-12-08",
-      "level": 1,
-      "count": null
-    },
-    {
-      "date": "2025-12-09",
-      "level": 1,
-      "count": null
-    },
-    {
-      "date": "2025-12-10",
-      "level": 1,
-      "count": null
-    },
-    {
-      "date": "2025-12-11",
-      "level": 2,
-      "count": null
-    },
-    {
-      "date": "2025-12-12",
-      "level": 1,
-      "count": null
-    },
-    {
-      "date": "2025-12-13",
-      "level": 0,
-      "count": null
-    },
     {
       "date": "2025-12-14",
       "level": 0,
@@ -1855,6 +1820,11 @@
     },
     {
       "date": "2026-12-12",
+      "level": 0,
+      "count": null
+    },
+    {
+      "date": "2026-12-13",
       "level": 0,
       "count": null
     }
